@@ -16,7 +16,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 async function migrate() {
   const client = new pg.Client({
     connectionString: process.env.MIGRATION_DATABASE_URL || process.env.DATABASE_URL,
-ssl: { rejectUnauthorized: false }  });
+    ssl: process.env.DATABASE_SSL === 'true' ? { rejectUnauthorized: true } : false
+  });
 
   const sql = await fs.readFile(path.join(__dirname, 'schema.sql'), 'utf-8');
 

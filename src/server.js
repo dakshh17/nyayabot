@@ -5,14 +5,6 @@ import cors from 'cors';
 import cookieParser from 'cookie-parser';
 import pinoHttp from 'pino-http';
 
-import path from 'node:path';
-import fs from 'node:fs';
-import { fileURLToPath } from 'node:url';
-
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const publicDir = path.join(__dirname, '..', 'public');
-const hasFrontendBuild = fs.existsSync(path.join(publicDir, 'index.html'));
-
 import { logger } from './utils/logger.js';
 import { assertRequiredEnv } from './utils/envCheck.js';
 
@@ -73,14 +65,6 @@ app.get('/health', async (req, res) => {
     res.status(503).json({ status: 'degraded', db: 'unreachable' });
   }
 });
-
-if (hasFrontendBuild) {
-  app.use(express.static(publicDir));
-  app.get('*', (req, res, next) => {
-    if (req.path.startsWith('/api') || req.path === '/health') return next();
-    res.sendFile(path.join(publicDir, 'index.html'));
-  });
-}
 
 // --- Error handling, always last ---
 app.use(notFoundHandler);

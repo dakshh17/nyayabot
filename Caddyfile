@@ -1,0 +1,20 @@
+{$DOMAIN} {
+	# Caddy gets a Let's Encrypt certificate for {$DOMAIN} automatically —
+	# no certbot, no manual renewal, no config beyond the domain name.
+
+	# API traffic goes to the backend container.
+	handle /api/* {
+		reverse_proxy backend:4000
+	}
+
+	handle /health {
+		reverse_proxy backend:4000
+	}
+
+	# Everything else goes to the frontend (React app).
+	handle {
+		reverse_proxy frontend:5173
+	}
+
+	encode gzip
+}
