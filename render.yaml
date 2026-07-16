@@ -2,20 +2,24 @@
 #
 # What changed vs. the paid original:
 #   1. The `databases:` block (Render managed Postgres, basic-256mb) is gone.
-#      Render's own free Postgres is an option too, but it's hard-deleted
-#      after 30 days with no warning — not worth it for anything you want to
-#      keep. Instead, point DATABASE_URL / MIGRATION_DATABASE_URL at a free
-#      external Postgres that supports pgvector and doesn't expire, e.g.:
+#      Instead, use a free external Postgres that supports pgvector and doesn't
+#      expire, e.g.:
 #        - Supabase free tier (supabase.com) — has pgvector built in
-#        - Neon free tier (neon.tech) — also has a pgvector extension
-#      Create the project there, run `CREATE EXTENSION IF NOT EXISTS vector;`
-#      once via their SQL editor, then paste the connection string into the
-#      Render dashboard as a secret (see envVars below).
-#   2. Both services below use `plan: free` instead of `starter`/paid tiers.
-#      Trade-off: the backend spins down after ~15 min idle and takes
-#      30-60s to wake on the next request. Fine for personal/demo use.
+#        - Neon free tier (neon.tech)
+#      Create the project there, run this in their SQL editor:
+#        CREATE EXTENSION IF NOT EXISTS vector;
+#      Then paste the connection string as DATABASE_URL in Render dashboard.
 #
-# Total monthly cost: $0 (you still pay per-token for Gemini API usage).
+#   2. Both services use `plan: free` instead of `starter`/paid tiers.
+#      Trade-off: backend spins down after ~15 min idle (cold starts ~30-60s).
+#
+#   3. No preDeployCommand (free tier doesn't support it).
+#      AFTER deployment, run the migration manually:
+#        - Open Render Dashboard → backend service → Shell tab
+#        - Run: node src/db/migrate.js
+#        - This creates all tables and enables pgvector on your Supabase DB.
+#
+# Total monthly cost: $0 (you pay per-token for Gemini API only).
 
 services:
   # --- Backend API ---
@@ -27,10 +31,6 @@ services:
     plan: free # spins down after ~15 min inactivity; free web service tier
     region: oregon
     healthCheckPath: /health
-    # Runs after build, before the app starts — applies schema.sql (including
-    # the pgvector extension, all tables, and the query_logs/documents
-    # metadata added in later migrations) on every deploy.
-    preDeployCommand: node src/db/migrate.js
     envVars:
       - key: NODE_ENV
         value: production
