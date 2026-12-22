@@ -26,8 +26,9 @@ class Settings(BaseSettings):
 
     # OpenRouter Models
     OPENROUTER_API_KEY: str = ""
-    OPENROUTER_REASONING_MODEL: str = "openai/gpt-4o-mini"
-    OPENROUTER_FLASH_MODEL: str = "openai/gpt-4o-mini"
+    OPENROUTER_REASONING_MODEL: str = "nvidia/nemotron-3.5-lightning:free"
+    OPENROUTER_FLASH_MODEL: str = "nvidia/nemotron-3.5-lightning:free"
+    OPENROUTER_FALLBACK_MODEL: str = "nvidia/nemotron-3.5-super-vl:free"
 
     # Standalone / Testing Mode (skip PostgreSQL + pgvector retrieval, run LLM pipeline only)
     DISABLE_DB: bool = False

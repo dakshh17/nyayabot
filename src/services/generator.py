@@ -365,14 +365,37 @@ Please provide your complete, grounded legal explanation following the mandatory
                     {"role": "system", "content": system_instruction},
                     {"role": "user", "content": user_content}
                 ]
-                
-                response_stream = await self.client.chat.completions.create(
-                    model=self.model,
-                    messages=messages,
-                    temperature=0.2,
-                    max_tokens=8192,
-                    stream=False
-                )
+
+                candidate_models = [self.model]
+                fallback_model = getattr(settings, "OPENROUTER_FALLBACK_MODEL", "")
+                if fallback_model and fallback_model not in candidate_models:
+                    candidate_models.append(fallback_model)
+
+                response_stream = None
+                last_err = None
+                for model_name in candidate_models:
+                    try:
+                        req_kwargs = {
+                            "model": model_name,
+                            "messages": messages,
+                            "temperature": 0.2,
+                            "max_tokens": 8192,
+                            "stream": False,
+                        }
+                        if "nemotron" in model_name.lower() or model_name.endswith(":free"):
+                            req_kwargs["extra_body"] = {"reasoning": {"effort": "none"}}
+                        logger.info(f"Using OpenRouter model: {model_name}")
+                        candidate_resp = await self.client.chat.completions.create(**req_kwargs)
+                        if candidate_resp.choices and (candidate_resp.choices[0].message.content or "").strip():
+                            response_stream = candidate_resp
+                            break
+                        last_err = RuntimeError(f"Empty content returned by {model_name}")
+                    except Exception as model_err:
+                        last_err = model_err
+                        logger.warning(f"OpenRouter model {model_name} failed ({model_err}); trying fallback if available.")
+
+                if response_stream is None:
+                    raise last_err or RuntimeError("All configured OpenRouter models failed.")
 
                 if response_stream.choices and response_stream.choices[0].message.content:
                     full_text = response_stream.choices[0].message.content

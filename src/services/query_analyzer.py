@@ -73,16 +73,23 @@ Respond ONLY with a valid JSON object matching this exact schema:
   "confidence": 0.95
 }}
 """
-                response = await self.client.chat.completions.create(
-                    model=self.model,
-                    messages=[{"role": "user", "content": prompt}],
-                    temperature=0.1,
-                    max_tokens=512,
-                    response_format={"type": "json_object"}
-                )
+                req_kwargs = {
+                    "model": self.model,
+                    "messages": [{"role": "user", "content": prompt}],
+                    "temperature": 0.1,
+                    "max_tokens": 512,
+                }
+                if "nemotron" in self.model.lower() or self.model.endswith(":free"):
+                    req_kwargs["extra_body"] = {"reasoning": {"effort": "none"}}
+                else:
+                    req_kwargs["response_format"] = {"type": "json_object"}
+
+                response = await self.client.chat.completions.create(**req_kwargs)
 
                 if response.choices and response.choices[0].message.content:
-                    data = json.loads(response.choices[0].message.content)
+                    raw_content = response.choices[0].message.content.strip()
+                    raw_content = re.sub(r'^```(?:json)?\s*|\s*```$', '', raw_content, flags=re.I | re.S).strip()
+                    data = json.loads(raw_content)
                     detected_persona = preferred_persona or (
                         PersonaEnum.ADVOCATE if data.get("persona") == "advocate" else PersonaEnum.CITIZEN
                     )
