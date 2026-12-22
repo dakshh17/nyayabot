@@ -30,15 +30,21 @@ async def chat_stream(
     authority guarding, reranking, and streams grounded responses via Server-Sent Events (SSE).
     """
     try:
+        standalone_mode = settings.DISABLE_DB or db is None
+
         # 1. Query Analysis & Intent Extraction
-        analyzer = QueryAnalyzer(client=openrouter_client)
+        # In standalone (no-DB) mode, skip the extra LLM call (deterministic regex + Art 20(1) timeline
+        # parser is instant and doubles free-tier daily chat capacity from 25/day to 50/day).
+        analyzer = QueryAnalyzer(
+            client=openrouter_client if not standalone_mode else None,
+            use_llm=not standalone_mode
+        )
         intent = await analyzer.analyze_query(
             query=request.query,
             preferred_persona=request.persona,
             provided_incident_date=request.incident_date
         )
 
-        standalone_mode = settings.DISABLE_DB or db is None
         if standalone_mode:
             # DB-free testing mode: run full query analysis + prompt firewalls + LLM pipeline directly
             top_sources = []

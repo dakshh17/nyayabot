@@ -18,9 +18,12 @@ class QueryAnalyzer:
     statutory sections, case citations, and incident timeline for retroactivity routing.
     """
 
-    def __init__(self, client: Optional[AsyncOpenAI] = None):
+    def __init__(self, client: Optional[AsyncOpenAI] = None, use_llm: bool = True):
         self.model = settings.OPENROUTER_FLASH_MODEL
-        if client is not None:
+        self.use_llm = use_llm
+        if not use_llm:
+            self.client = None
+        elif client is not None:
             self.client = client
         elif settings.OPENROUTER_API_KEY and settings.OPENROUTER_API_KEY != "dummy_key_for_dev":
             self.client = AsyncOpenAI(base_url="https://openrouter.ai/api/v1", api_key=settings.OPENROUTER_API_KEY, timeout=30.0)
@@ -55,13 +58,13 @@ class QueryAnalyzer:
         # Fast heuristic extraction for baseline
         acts, sections, citations = self._extract_regex_entities(query)
 
-        # Call OpenRouter (OpenAI SDK) if configured
-        if self.client and settings.OPENROUTER_API_KEY and settings.OPENROUTER_API_KEY != "dummy_key_for_dev":
+        # Call OpenRouter (OpenAI SDK) if enabled and configured
+        if self.use_llm and self.client and settings.OPENROUTER_API_KEY and settings.OPENROUTER_API_KEY != "dummy_key_for_dev":
             try:
                 prompt = f"""You are a Legal Intent Classifier for the Indian Legal System.
 Analyze the user query: "{query}"
 
-Respond ONLY with a valid JSON object matching this exact schema:
+Respond ONLY with a valid, concise JSON object (max 5 items per array, search_query_optimized under 25 words) matching this exact schema:
 {{
   "persona": "citizen" or "advocate",
   "extracted_acts": ["list of statutes/acts mentioned or relevant e.g. BNS, IPC, CrPC, BNSS, Constitution"],
@@ -77,7 +80,7 @@ Respond ONLY with a valid JSON object matching this exact schema:
                     "model": self.model,
                     "messages": [{"role": "user", "content": prompt}],
                     "temperature": 0.1,
-                    "max_tokens": 512,
+                    "max_tokens": 768,
                 }
                 if "nemotron" in self.model.lower() or self.model.endswith(":free"):
                     req_kwargs["extra_body"] = {"reasoning": {"effort": "none"}}

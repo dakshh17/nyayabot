@@ -1,0 +1,215 @@
+{
+  "summary": {
+    "mode": "probe",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
+    "total": 12,
+    "succeeded": 7,
+    "p1": 58.3,
+    "p2": 58.3,
+    "p3": 58.3,
+    "p4": 57.5,
+    "p5": 55.8,
+    "composite": 57.7,
+    "p50_latency_sec": 26.63,
+    "p95_latency_sec": 39.11,
+    "by_domain": {
+      "Multi-Stage Criminal Forgery & Fraud": 100.0,
+      "Cyber-Extortion, Deepfakes & Data Privacy": 99.0,
+      "False Implications & Defense Strategies": 98.5,
+      "Special & Local Laws": 0,
+      "Whistleblower & Third-Party Procedural Safeguards": 48.5,
+      "Civil-Commercial vs. Criminal Threshold Disputes": 0
+    }
+  },
+  "results": [
+    {
+      "id": "1",
+      "domain": "Multi-Stage Criminal Forgery & Fraud",
+      "user_role": "Complainant",
+      "timeline_gt": "IPC_Only",
+      "latency_sec": 35.65,
+      "chars": 9535,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 100,
+      "p5": 100,
+      "composite": 100.0,
+      "notes": []
+    },
+    {
+      "id": "2",
+      "domain": "Multi-Stage Criminal Forgery & Fraud",
+      "user_role": "Accused",
+      "timeline_gt": "BNS_Only",
+      "latency_sec": 36.79,
+      "chars": 9929,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 100,
+      "p5": 100,
+      "composite": 100.0,
+      "notes": []
+    },
+    {
+      "id": "6",
+      "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+      "user_role": "Complainant",
+      "timeline_gt": "BNS_Only",
+      "latency_sec": 39.11,
+      "chars": 9644,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 90,
+      "p5": 100,
+      "composite": 98.0,
+      "notes": [
+        "missing expected statutes: ['IT Act Sec 67']",
+        "no case precedent cited"
+      ]
+    },
+    {
+      "id": "7",
+      "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+      "user_role": "Accused",
+      "timeline_gt": "IPC_Only",
+      "latency_sec": 36.94,
+      "chars": 8556,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 100,
+      "p5": 100,
+      "composite": 100.0,
+      "notes": []
+    },
+    {
+      "id": "11",
+      "domain": "False Implications & Defense Strategies",
+      "user_role": "Accused",
+      "timeline_gt": "BNS_Only",
+      "latency_sec": 26.51,
+      "chars": 7869,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 100,
+      "p5": 85,
+      "composite": 97.0,
+      "notes": [
+        "missing expected statutes: ['BNSS Sec 35']",
+        "unverified sections: ['481']"
+      ]
+    },
+    {
+      "id": "12",
+      "domain": "False Implications & Defense Strategies",
+      "user_role": "Accused",
+      "timeline_gt": "IPC_Only",
+      "latency_sec": 26.75,
+      "chars": 9115,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 100,
+      "p5": 100,
+      "composite": 100.0,
+      "notes": []
+    },
+    {
+      "id": "16",
+      "domain": "Special & Local Laws",
+      "error": true,
+      "latency_sec": 7.22,
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "p4": 0,
+      "p5": 0,
+      "composite": 0,
+      "notes": [
+        "API error"
+      ]
+    },
+    {
+      "id": "17",
+      "domain": "Special & Local Laws",
+      "error": true,
+      "latency_sec": 5.84,
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "p4": 0,
+      "p5": 0,
+      "composite": 0,
+      "notes": [
+        "API error"
+      ]
+    },
+    {
+      "id": "21",
+      "domain": "Whistleblower & Third-Party Procedural Safeguards",
+      "user_role": "Witness",
+      "timeline_gt": "BNS_Only",
+      "latency_sec": 54.13,
+      "chars": 7646,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 100,
+      "p5": 85,
+      "composite": 97.0,
+      "notes": [
+        "unverified sections: ['201', '325']"
+      ]
+    },
+    {
+      "id": "22",
+      "domain": "Whistleblower & Third-Party Procedural Safeguards",
+      "error": true,
+      "latency_sec": 8.82,
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "p4": 0,
+      "p5": 0,
+      "composite": 0,
+      "notes": [
+        "API error"
+      ]
+    },
+    {
+      "id": "26",
+      "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+      "error": true,
+      "latency_sec": 5.44,
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "p4": 0,
+      "p5": 0,
+      "composite": 0,
+      "notes": [
+        "API error"
+      ]
+    },
+    {
+      "id": "27",
+      "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+      "error": true,
+      "latency_sec": 5.3,
+      "p1": 0,
+      "p2": 0,
+      "p3": 0,
+      "p4": 0,
+      "p5": 0,
+      "composite": 0,
+      "notes": [
+        "API error"
+      ]
+    }
+  ]
+}

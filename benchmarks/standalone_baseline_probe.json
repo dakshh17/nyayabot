@@ -1,0 +1,240 @@
+{
+  "summary": {
+    "mode": "probe",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "fallback_model": "nvidia/nemotron-3.5-super-vl:free",
+    "total": 12,
+    "succeeded": 12,
+    "p1": 95,
+    "p2": 98.3,
+    "p3": 96.9,
+    "p4": 96.7,
+    "p5": 90,
+    "composite": 95.4,
+    "p50_latency_sec": 31.75,
+    "p95_latency_sec": 44.68,
+    "by_domain": {
+      "Multi-Stage Criminal Forgery & Fraud": 91.3,
+      "Cyber-Extortion, Deepfakes & Data Privacy": 94.0,
+      "False Implications & Defense Strategies": 95.5,
+      "Special & Local Laws": 96.0,
+      "Whistleblower & Third-Party Procedural Safeguards": 97.5,
+      "Civil-Commercial vs. Criminal Threshold Disputes": 98.0
+    }
+  },
+  "results": [
+    {
+      "id": "1",
+      "domain": "Multi-Stage Criminal Forgery & Fraud",
+      "user_role": "Complainant",
+      "timeline_gt": "IPC_Only",
+      "latency_sec": 47.87,
+      "chars": 10230,
+      "p1": 80,
+      "p2": 80,
+      "p3": 93,
+      "p4": 90,
+      "p5": 85,
+      "composite": 85.6,
+      "notes": [
+        "missing complainant BNSS section",
+        "missing BNSS/BSA procedural code",
+        "electronic evidence mentioned without explicit Section 63 BSA",
+        "no case precedent cited",
+        "unverified sections: ['155', '73']"
+      ]
+    },
+    {
+      "id": "2",
+      "domain": "Multi-Stage Criminal Forgery & Fraud",
+      "user_role": "Accused",
+      "timeline_gt": "BNS_Only",
+      "latency_sec": 36.15,
+      "chars": 9124,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 100,
+      "p5": 85,
+      "composite": 97.0,
+      "notes": [
+        "unverified sections: ['333']"
+      ]
+    },
+    {
+      "id": "6",
+      "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+      "user_role": "Complainant",
+      "timeline_gt": "BNS_Only",
+      "latency_sec": 26.86,
+      "chars": 9440,
+      "p1": 80,
+      "p2": 100,
+      "p3": 100,
+      "p4": 90,
+      "p5": 85,
+      "composite": 91.0,
+      "notes": [
+        "missing complainant BNSS section",
+        "missing expected statutes: ['IT Act Sec 66E', 'IT Act Sec 67']",
+        "no case precedent cited",
+        "unverified sections: ['352C']"
+      ]
+    },
+    {
+      "id": "7",
+      "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+      "user_role": "Accused",
+      "timeline_gt": "IPC_Only",
+      "latency_sec": 44.68,
+      "chars": 10862,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 100,
+      "p5": 85,
+      "composite": 97.0,
+      "notes": [
+        "unverified sections: ['50']"
+      ]
+    },
+    {
+      "id": "11",
+      "domain": "False Implications & Defense Strategies",
+      "user_role": "Accused",
+      "timeline_gt": "BNS_Only",
+      "latency_sec": 26.53,
+      "chars": 8156,
+      "p1": 100,
+      "p2": 100,
+      "p3": 85,
+      "p4": 100,
+      "p5": 85,
+      "composite": 94.0,
+      "notes": [
+        "no numeric timeline",
+        "unverified sections: ['486']"
+      ]
+    },
+    {
+      "id": "12",
+      "domain": "False Implications & Defense Strategies",
+      "user_role": "Accused",
+      "timeline_gt": "IPC_Only",
+      "latency_sec": 29.21,
+      "chars": 7213,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 100,
+      "p5": 85,
+      "composite": 97.0,
+      "notes": [
+        "unverified sections: ['160']"
+      ]
+    },
+    {
+      "id": "16",
+      "domain": "Special & Local Laws",
+      "user_role": "Complainant",
+      "timeline_gt": "BNS_Only",
+      "latency_sec": 23.47,
+      "chars": 8569,
+      "p1": 100,
+      "p2": 100,
+      "p3": 85,
+      "p4": 90,
+      "p5": 85,
+      "composite": 92.0,
+      "notes": [
+        "no numeric timeline",
+        "no case precedent cited",
+        "unverified sections: ['14A', '2']"
+      ]
+    },
+    {
+      "id": "17",
+      "domain": "Special & Local Laws",
+      "user_role": "Accused",
+      "timeline_gt": "IPC_Only",
+      "latency_sec": 29.21,
+      "chars": 10281,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 100,
+      "p5": 100,
+      "composite": 100.0,
+      "notes": []
+    },
+    {
+      "id": "21",
+      "domain": "Whistleblower & Third-Party Procedural Safeguards",
+      "user_role": "Witness",
+      "timeline_gt": "BNS_Only",
+      "latency_sec": 35.82,
+      "chars": 9583,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 90,
+      "p5": 85,
+      "composite": 95.0,
+      "notes": [
+        "no case precedent cited",
+        "unverified sections: ['2']"
+      ]
+    },
+    {
+      "id": "22",
+      "domain": "Whistleblower & Third-Party Procedural Safeguards",
+      "user_role": "Witness",
+      "timeline_gt": "IPC_Only",
+      "latency_sec": 34.89,
+      "chars": 10566,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 100,
+      "p5": 100,
+      "composite": 100.0,
+      "notes": [
+        "missing expected statutes: ['Whistleblower Protection Act']"
+      ]
+    },
+    {
+      "id": "26",
+      "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+      "user_role": "Complainant",
+      "timeline_gt": "BNS_Only",
+      "latency_sec": 33.4,
+      "chars": 9925,
+      "p1": 80,
+      "p2": 100,
+      "p3": 100,
+      "p4": 100,
+      "p5": 100,
+      "composite": 96.0,
+      "notes": [
+        "missing complainant BNSS section"
+      ]
+    },
+    {
+      "id": "27",
+      "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+      "user_role": "Accused",
+      "timeline_gt": "IPC_Only",
+      "latency_sec": 30.11,
+      "chars": 8567,
+      "p1": 100,
+      "p2": 100,
+      "p3": 100,
+      "p4": 100,
+      "p5": 100,
+      "composite": 100.0,
+      "notes": [
+        "missing expected statutes: ['Art 226']"
+      ]
+    }
+  ]
+}

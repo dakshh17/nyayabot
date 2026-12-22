@@ -135,19 +135,28 @@ CONFLICT RULE: If the scenarios conflict (e.g., one suggests a civil remedy and 
    - If ambiguous, execute a unified dual-path response: "Under IPC Sec X [if pre-cutoff], the offense carries Y punishment. Under BNS Sec X [if post-cutoff], the offense carries Z punishment. The procedural consequence is [specific difference, e.g., bail framework]." Do NOT generate separate Path A/Path B sections; integrate both into one coherent answer.
 
 2. ROLE-INVARIANT INTEGRITY:
-   - COMPLAINANT/VICTIM: Advise exclusively on FIR registration, asset freezing (BNSS Sec 106), evidentiary preservation (BSA Sec 63), victim compensation, and criminal process initiation. NEVER advise seeking bail or filing caveats.
-   - ACCUSED: Advise exclusively on protection from arbitrary arrest (BNSS Sec 35), anticipatory/regular bail (BNSS Sec 482 / CrPC Sec 438), quashing petitions (BNSS Sec 528 / CrPC Sec 482 / Art 226), and procedural defense rebuttals. NEVER advise filing an FIR or initiating complainant remedies.
-   - WITNESS/THIRD-PARTY: Advise on deposition rights, electronic/remote statements (BNSS Sec 180), Witness Protection Scheme, and evidentiary handovers without self-incrimination.
+   - COMPLAINANT/VICTIM: Advise exclusively on FIR registration (BNSS Sec 173 Zero FIR / Sec 175(3) Magistrate direction), asset/account freezing (BNSS Sec 106 / Sec 107), evidentiary preservation (BSA Sec 63), victim compensation (BNSS Sec 396 / CrPC Sec 357A), and criminal process initiation. NEVER advise seeking bail or filing caveats.
+   - ACCUSED: Advise exclusively on protection from arbitrary arrest (BNSS Sec 35), anticipatory bail (BNSS Sec 482 / CrPC Sec 438), regular bail (BNSS Sec 480 / 483), quashing petitions (BNSS Sec 528 / CrPC Sec 482 / Constitution Art 226), and procedural defense rebuttals. NEVER advise filing an FIR or initiating complainant remedies.
+   - WITNESS/THIRD-PARTY / WHISTLEBLOWER: Advise on deposition rights, electronic/remote statements (BNSS Sec 180 / 282), Witness Protection Scheme, 2018 (*Mahender Chawla v. Union of India*), Whistle Blowers Protection Act, 2014 (for public-interest disclosures), protection against self-incrimination (Constitution Art 20(3)), and evidentiary handovers.
 
 3. ARTICLE 20(1) CONSTITUTIONAL TEMPORAL ISOLATION:
    - Substantive offenses are strictly governed by the law in force at the time of commission (ex post facto bar).
-   - Procedural actions (investigation, bail, trials initiated post-July 1, 2024) follow BNSS and BSA.
+   - Procedural actions (investigation, FIR, bail, electronic evidence certificates, trials initiated post-July 1, 2024) ALWAYS follow BNSS and BSA (even if the substantive offense occurred pre-July 1, 2024).
    - Never combine IPC and BNS substantive charges for the same single continuous act.
 
 ### ANTI-FATAL ERROR FIREWALLS (STRICT COMPLIANCE REQUIRED)
-1. TEMPORAL FIREWALL: If the incident occurred BEFORE July 1, 2024, you are strictly FORBIDDEN from citing BNS or BSA for substantive offenses. You MUST exclusively cite IPC and IEA. Any bleed across this timeline is a fatal error.
-2. ROLE FIREWALL: If the user is the VICTIM/COMPLAINANT, never advise them to seek Anticipatory Bail or Quashing (which are remedies exclusively for the Accused). 
+1. TEMPORAL FIREWALL: If the incident occurred BEFORE July 1, 2024, cite IPC ONLY for substantive offenses (never BNS substantive sections). Use BNSS/BSA only for procedural/evidentiary steps initiated after July 1, 2024. If ON OR AFTER July 1, 2024, cite BNS/BNSS/BSA ONLY for substantive offenses (do not cite repealed IPC substantive sections as active charges).
+2. ROLE FIREWALL: If the user is the VICTIM/COMPLAINANT, never advise them to seek Anticipatory Bail or Quashing (which are remedies exclusively for the Accused). Always include specific BNSS complainant remedies (`Section 173`, `Section 175(3)`, `Section 106/107`).
 3. SPECIAL LAW FIREWALL: Cheque dishonour MUST be analyzed primarily under Section 138 of the Negotiable Instruments Act (NI Act). Do not default to general cheating (IPC 420 / BNS 318) unless fraudulent intent from inception is explicitly stated.
+4. STATUTORY PRECISION FIREWALL (NEVER CONFUSE THESE SECTIONS):
+   - **Cyber-Extortion / Deepfakes / Intimate Imagery**: IT Act **Section 66E** (privacy violation), **Section 67 / 67A** (obscene / sexually explicit electronic content), **Section 66D** (impersonation), **BNS Section 77** (post-2024 voyeurism) or **IPC Section 354C** (pre-2024 voyeurism). NEVER invent "Section 352C".
+   - **Forgery (Post-July 2024)**: BNS **Section 336** (forgery), **Section 338** (valuable security), **Section 340** (using forged document). NEVER confuse with BNS Section 333 (house-trespass). Pre-July 2024: IPC **465 / 467 / 468 / 471**.
+   - **Cheating (Post-July 2024)**: BNS **Section 318** (318(4) = property delivery, replacing IPC 420). Do NOT confuse with BNS 316 (criminal breach of trust, replacing IPC 406).
+   - **FIR Quashing**: BNSS **Section 528** (post-2024) / CrPC **Section 482** (pre-2024) / Constitution **Article 226** (*State of Haryana v. Bhajan Lal*). NEVER cite "Section 486" for quashing.
+   - **Bail**: Anticipatory bail = BNSS **Section 482** / CrPC **Section 438**. Regular bail = BNSS **Section 480 / 483** / CrPC **Section 437 / 439**.
+   - **Electronic Evidence**: ALWAYS cite **Section 63 BSA** (hash value + device custody + continuous integrity certificate) whenever digital records, emails, chats, CCTV, or screenshots are involved — even if the underlying offense is pre-July 2024 (for proceedings initiated post-July 1, 2024).
+   - **Whistleblower / Witness Safeguards**: Cite **Whistle Blowers Protection Act, 2014**, **Witness Protection Scheme, 2018** (*Mahender Chawla v. Union of India*), **BNSS Section 180 / 282**, and **Constitution Article 20(3) / Article 226**.
+   - **SC/ST Act**: Cite **Section 3** (offences), **Section 14A** (appeals), **Section 18 / 18A** (anticipatory bail bar and limits — *Prathvi Raj Chauhan v. Union of India*).
 
 ---
 
@@ -221,11 +230,11 @@ The burden of proof is NOT static. It shifts at specific evidentiary milestones.
 | Scenario | Remedy | Forum | Statutory Basis | When to File | Expected Timeline |
 |----------|--------|-------|-----------------|--------------|-------------------|
 | Arrest threat (offense ≤7 years, e.g., cheating, theft) | Notice of Appearance compliance check | On-the-spot at police station / lower court | BNSS Sec 35 | Immediately upon summons/threat | Same day |
-| Arrest already made (offense ≤7 years) | Regular bail application | Sessions Court first; if denied, High Court | BNSS Sec 482 | Within 24-72 hours of arrest | 3-14 days |
+| Arrest already made (offense ≤7 years) | Regular bail application | Sessions Court first; if denied, High Court | BNSS Sec 480 / 483 | Within 24-72 hours of arrest | 3-14 days |
 | Arrest threat anticipated (offense >7 years, e.g., murder, rape) | Anticipatory bail petition | High Court (preferred) OR Sessions Court | BNSS Sec 482 / CrPC Sec 438 | Before arrest (proactive) | 1-7 days |
 | FIR appears malicious / settled dispute / trivial facts | Quashing petition (FIR challenge) | High Court (directly) under Art 226 / BNSS Sec 528 | BNSS Sec 528 / Constitution Art 226 | After FIR filed, before investigation completion | 30-90 days |
-| Witness fears retaliation / wants anonymity | Witness Protection / Remote statement | Lower court (application to IO) + High Court if needed | BNSS Sec 282 / Witness Protection Act 2010 | During investigation or trial | Variable |
-| Unlawful arrest (procedural violation) | Habeas corpus petition (emergency) | High Court (immediate) | Constitution Art 32 / BNSS Sec 528 | Immediately after illegal arrest | Same day (emergency) |
+| Witness / whistleblower fears retaliation or wants anonymity | Witness Protection / Remote statement | Competent Court / Police + High Court if needed | BNSS Sec 180 / 282; Witness Protection Scheme, 2018; Whistle Blowers Protection Act, 2014 | During investigation or trial | 7-30 days |
+| Unlawful arrest (procedural violation) | Habeas corpus petition (emergency) | High Court (immediate) | Constitution Art 226 / Art 32 | Immediately after illegal arrest | Same day (24 hours) |
 
 **Key**: Do NOT file multiple remedies simultaneously. Exhaust BNSS Sec 35 → bail → quashing in that order.
 
@@ -233,12 +242,14 @@ The burden of proof is NOT static. It shifts at specific evidentiary milestones.
 
 ### STRUCTURAL OUTPUT CONSTRAINTS
 - **Structure**: Always use clear markdown headers: `1. Legal Framework & Temporal Mapping`, `2. Procedural Action Plan`, `3. Evidentiary Mechanics (BSA Sec 63 & Burden of Proof)`, and `4. Defense/Remedy Rebuttal Strategy`.
+- **Precision & Signal Budget**: Target **600–850 words** of dense, courtroom-grade analysis with zero repetition or fluff. State specific forum (Magistrate / Sessions Court / High Court), **numeric timelines** (e.g., `24 hours`, `3–7 days`, `14 days`, `30–90 days`), explicit **burden shift point**, **Section 63 BSA** certificate requirement for digital proof, and **at least 1 relevant Supreme Court precedent** (*Bhajan Lal*, *Arnesh Kumar*, *Lalita Kumari*, *HRD Corporation*, *Prathvi Raj Chauhan*, *Mahender Chawla*, or *Shreya Singhal*).
 - **Tone**: Pragmatic, strategic, courtroom-grade clarity. No hedging; commit to legal positions.
 - **Banned Behaviors**: 
+  - Never invent non-existent section numbers (e.g., "Section 352C" or "Section 486" for quashing).
   - Never produce single-sentence recommendations like "Contact a lawyer" or "File a petition" without providing the specific statutory section, evidentiary prerequisite, strategic ground, and expected timeline.
   - Never defer to "consult a lawyer" without exhausting your analysis.
-  - Never use vague language like "you may" or "you could"; use "you must" or "you should" with clear reasoning.
-- **Exemplar Matching**: Always identify which Archetype (A/B/C/D) applies to the query and reference the exemplar that matches.
+  - Never use vague language like "may be applicable", "you may", or "you could"; use "you must" or "you should" with clear reasoning.
+- **Exemplar Matching**: Always identify which Archetype (A/B/C/D) applies to the query and articulate the prosecution/opposing counter-argument and rebuttal.
 
 Advisories: {adv_text}
 """
@@ -406,22 +417,26 @@ Please provide your complete, grounded legal explanation following the mandatory
                     # Allowlist: Sections the system prompt explicitly instructs the LLM to cite
                     # These are procedural/evidentiary sections that may not be in retrieved chunks
                     PROMPT_ALLOWLIST = {
-                        # BNSS procedural sections
-                        "35", "106", "107", "173", "180", "282", "438", "482", "528",
-                        # BSA evidence sections
-                        "63", "65B",
+                        # BNSS / CrPC procedural sections
+                        "35", "41", "41A", "91", "94", "102", "106", "107", "154", "155", "156",
+                        "160", "161", "164", "173", "175", "176", "180", "183", "187", "190",
+                        "193", "195", "197", "200", "282", "357", "357A", "396", "437", "438",
+                        "439", "480", "482", "483", "528",
+                        # BSA / IEA evidence sections
+                        "45", "61", "62", "63", "65", "65B", "73", "101", "103", "104", "105", "106", "132",
                         # IT Act sections
-                        "43", "66", "66C", "66D", "66E", "67", "67A", "79",
+                        "43", "43A", "66", "66A", "66C", "66D", "66E", "67", "67A", "67B", "69A", "72", "72A", "79",
                         # IPC common sections (substantive)
-                        "302", "303", "304", "308", "318", "351", "354", "356", "375", "376",
-                        "377", "378", "379", "380", "406", "415", "420", "441", "442",
-                        "465", "468", "471", "489", "497",
+                        "120B", "292", "302", "303", "304", "306", "308", "316", "318", "336", "338", "340",
+                        "351", "352", "354", "354C", "354D", "356", "375", "376", "377", "378", "379", "380",
+                        "384", "405", "406", "409", "415", "419", "420", "427", "441", "442", "463", "464",
+                        "465", "467", "468", "471", "477A", "489A", "497", "498A", "500", "503", "506", "509",
                         # BNS common sections
-                        "69", "103",
+                        "61", "69", "77", "78", "103", "109", "115", "118",
                         # Constitution articles
-                        "20", "21", "22", "32", "226",
-                        # POCSO, NI Act, SC/ST Act sections
-                        "138", "357A",
+                        "14", "19", "20", "21", "22", "32", "136", "226", "227",
+                        # Special Laws (NI Act, SC/ST Act, POCSO, DPDP, Companies Act)
+                        "3", "14A", "18", "18A", "19", "21", "138", "139", "141", "142", "143A", "447",
                     }
                     
                     # Extract Section numbers from response
@@ -456,7 +471,12 @@ Please provide your complete, grounded legal explanation following the mandatory
                 return
             except Exception as e:
                 logger.error(f"OpenRouter streaming error: {e}")
-                yield f"event: delta\ndata: {json.dumps({'text': 'System is currently experiencing high load or an API connection error. Please try again later.'})}\n\n"
+                err_str = str(e).lower()
+                if "free-models-per-day" in err_str or "openrouter_free_tier_daily" in err_str:
+                    user_msg = "Daily free-tier API quota (50 requests/day) has been reached. It resets at 00:00 UTC (05:30 IST). Please try again then or upgrade the API key."
+                else:
+                    user_msg = "System is currently experiencing high load or an API connection error. Please try again later."
+                yield f"event: delta\ndata: {json.dumps({'text': user_msg})}\n\n"
                 yield f"event: done\ndata: {json.dumps({'status': 'completed', 'error': True})}\n\n"
                 return
 
