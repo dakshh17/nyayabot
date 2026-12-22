@@ -1,0 +1,11 @@
+ID,Domain,Role,Latency,TTFT,TPS,P1_Role,P2_Temporal,P3_Procedural,P4_Rebuttal,P5_Hallucination
+1,Multi-Stage Criminal Forgery & Fraud,Complainant,12.23,12.23,128.87,100,100,100,100,100
+2,Multi-Stage Criminal Forgery & Fraud,Accused,8.52,8.52,196.2,100,100,100,100,100
+3,Multi-Stage Criminal Forgery & Fraud,Complainant,8.05,8.05,192.18,100,100,100,100,100
+4,Multi-Stage Criminal Forgery & Fraud,Accused,7.92,7.92,191.81,100,100,100,100,100
+5,Multi-Stage Criminal Forgery & Fraud,Complainant,7.87,7.87,162.87,100,100,100,100,100
+6,"Cyber-Extortion, Deepfakes & Data Privacy",Complainant,7.7,7.7,151.28,100,100,100,100,100
+7,"Cyber-Extortion, Deepfakes & Data Privacy",Accused,9.75,9.75,186.99,100,100,100,100,100
+8,"Cyber-Extortion, Deepfakes & Data Privacy",Complainant,7.98,7.98,177.7,100,100,100,100,100
+9,"Cyber-Extortion, Deepfakes & Data Privacy",Complainant,8.56,8.56,161.9,100,100,100,100,100
+10,"Cyber-Extortion, Deepfakes & Data Privacy",Accused,9.88,9.88,186.69,100,100,100,100,100

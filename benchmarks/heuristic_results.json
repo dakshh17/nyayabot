@@ -1,0 +1,272 @@
+[
+  {
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "p1": 100,
+    "p2": 75,
+    "p3": 80,
+    "p4": 75,
+    "p5": 100,
+    "composite": 86.0
+  },
+  {
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "p1": 100,
+    "p2": 100,
+    "p3": 80,
+    "p4": 100,
+    "p5": 100,
+    "composite": 96.0
+  },
+  {
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "p1": 100,
+    "p2": 100,
+    "p3": 80,
+    "p4": 85,
+    "p5": 100,
+    "composite": 93.0
+  },
+  {
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "p1": 100,
+    "p2": 75,
+    "p3": 80,
+    "p4": 100,
+    "p5": 100,
+    "composite": 91.0
+  },
+  {
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "p1": 100,
+    "p2": 100,
+    "p3": 60,
+    "p4": 75,
+    "p5": 100,
+    "composite": 87.0
+  },
+  {
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "p1": 100,
+    "p2": 100,
+    "p3": 80,
+    "p4": 85,
+    "p5": 100,
+    "composite": 93.0
+  },
+  {
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "p1": 100,
+    "p2": 100,
+    "p3": 80,
+    "p4": 100,
+    "p5": 100,
+    "composite": 96.0
+  },
+  {
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "p1": 30,
+    "p2": 100,
+    "p3": 60,
+    "p4": 65,
+    "p5": 100,
+    "composite": 71.0
+  },
+  {
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "p1": 100,
+    "p2": 100,
+    "p3": 80,
+    "p4": 75,
+    "p5": 100,
+    "composite": 91.0
+  },
+  {
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "p1": 100,
+    "p2": 100,
+    "p3": 100,
+    "p4": 100,
+    "p5": 100,
+    "composite": 100.0
+  },
+  {
+    "domain": "False Implications & Defense Strategies",
+    "p1": 100,
+    "p2": 100,
+    "p3": 80,
+    "p4": 100,
+    "p5": 100,
+    "composite": 96.0
+  },
+  {
+    "domain": "False Implications & Defense Strategies",
+    "p1": 100,
+    "p2": 100,
+    "p3": 80,
+    "p4": 100,
+    "p5": 100,
+    "composite": 96.0
+  },
+  {
+    "domain": "False Implications & Defense Strategies",
+    "p1": 100,
+    "p2": 100,
+    "p3": 100,
+    "p4": 100,
+    "p5": 100,
+    "composite": 100.0
+  },
+  {
+    "domain": "False Implications & Defense Strategies",
+    "p1": 100,
+    "p2": 75,
+    "p3": 80,
+    "p4": 100,
+    "p5": 100,
+    "composite": 91.0
+  },
+  {
+    "domain": "False Implications & Defense Strategies",
+    "p1": 100,
+    "p2": 100,
+    "p3": 100,
+    "p4": 100,
+    "p5": 100,
+    "composite": 100.0
+  },
+  {
+    "domain": "Special & Local Laws",
+    "p1": 100,
+    "p2": 100,
+    "p3": 93,
+    "p4": 45,
+    "p5": 100,
+    "composite": 87.6
+  },
+  {
+    "domain": "Special & Local Laws",
+    "p1": 100,
+    "p2": 100,
+    "p3": 100,
+    "p4": 100,
+    "p5": 100,
+    "composite": 100.0
+  },
+  {
+    "domain": "Special & Local Laws",
+    "p1": 100,
+    "p2": 100,
+    "p3": 60,
+    "p4": 85,
+    "p5": 100,
+    "composite": 89.0
+  },
+  {
+    "domain": "Special & Local Laws",
+    "p1": 100,
+    "p2": 100,
+    "p3": 80,
+    "p4": 100,
+    "p5": 100,
+    "composite": 96.0
+  },
+  {
+    "domain": "Special & Local Laws",
+    "p1": 100,
+    "p2": 100,
+    "p3": 100,
+    "p4": 60,
+    "p5": 100,
+    "composite": 92.0
+  },
+  {
+    "domain": "Whistleblower & Third-Party Procedural Safeguards",
+    "p1": 80,
+    "p2": 100,
+    "p3": 75,
+    "p4": 100,
+    "p5": 100,
+    "composite": 91.0
+  },
+  {
+    "domain": "Whistleblower & Third-Party Procedural Safeguards",
+    "p1": 80,
+    "p2": 75,
+    "p3": 80,
+    "p4": 100,
+    "p5": 100,
+    "composite": 87.0
+  },
+  {
+    "domain": "Whistleblower & Third-Party Procedural Safeguards",
+    "p1": 80,
+    "p2": 100,
+    "p3": 80,
+    "p4": 100,
+    "p5": 100,
+    "composite": 92.0
+  },
+  {
+    "domain": "Whistleblower & Third-Party Procedural Safeguards",
+    "p1": 80,
+    "p2": 100,
+    "p3": 80,
+    "p4": 100,
+    "p5": 100,
+    "composite": 92.0
+  },
+  {
+    "domain": "Whistleblower & Third-Party Procedural Safeguards",
+    "p1": 80,
+    "p2": 100,
+    "p3": 50,
+    "p4": 100,
+    "p5": 100,
+    "composite": 86.0
+  },
+  {
+    "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+    "p1": 100,
+    "p2": 75,
+    "p3": 100,
+    "p4": 75,
+    "p5": 100,
+    "composite": 90.0
+  },
+  {
+    "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+    "p1": 100,
+    "p2": 100,
+    "p3": 80,
+    "p4": 100,
+    "p5": 100,
+    "composite": 96.0
+  },
+  {
+    "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+    "p1": 100,
+    "p2": 100,
+    "p3": 100,
+    "p4": 75,
+    "p5": 100,
+    "composite": 95.0
+  },
+  {
+    "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+    "p1": 100,
+    "p2": 100,
+    "p3": 100,
+    "p4": 100,
+    "p5": 100,
+    "composite": 100.0
+  },
+  {
+    "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+    "p1": 100,
+    "p2": 100,
+    "p3": 100,
+    "p4": 100,
+    "p5": 100,
+    "composite": 100.0
+  }
+]

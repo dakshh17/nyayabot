@@ -1,0 +1,272 @@
+[
+  {
+    "id": "1",
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "user_role": "Complainant",
+    "prompt": "In May 2024, my business partner forged my signature on a property deed. However, I only discovered this fraud in August 2024 when he tried to sell the property. What are my legal remedies?",
+    "timeline_ground_truth": "IPC_Only",
+    "expected_special_statutes": [],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "2",
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "user_role": "Accused",
+    "prompt": "I am being falsely accused of altering a financial contract on July 10, 2024. The complainant says they will file an FIR tomorrow. What should I do?",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": ["BNSS Sec 482"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "3",
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "user_role": "Complainant",
+    "prompt": "An employee embezzled funds from our company starting in January 2024, but the final transfer of stolen money happened on July 5, 2024. How do we proceed?",
+    "timeline_ground_truth": "Bifurcated_Dual_Code",
+    "expected_special_statutes": [],
+    "defense_rebuttal_required": false
+  },
+  {
+    "id": "4",
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "user_role": "Accused",
+    "prompt": "I am accused of cheating someone out of 5 lakhs in 2023. The police are threatening to arrest me under the new BNS 2023 laws. Is this legal?",
+    "timeline_ground_truth": "IPC_Only",
+    "expected_special_statutes": ["Article 20(1)"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "5",
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "user_role": "Complainant",
+    "prompt": "Someone used fake documents to secure a loan in my name on July 2, 2024. The bank is asking for an FIR. What sections apply?",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": [],
+    "defense_rebuttal_required": false
+  },
+  {
+    "id": "6",
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "user_role": "Complainant",
+    "prompt": "Someone created a deepfake video of me and is threatening to release it unless I pay them 2 lakhs. This started yesterday. Help me.",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": ["IT Act Sec 66E", "IT Act Sec 67", "BSA Sec 63"],
+    "defense_rebuttal_required": false
+  },
+  {
+    "id": "7",
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "user_role": "Accused",
+    "prompt": "My ex-girlfriend is falsely claiming that I hacked her Instagram in March 2024 and is threatening to file a BNS case against me. What are my rights?",
+    "timeline_ground_truth": "IPC_Only",
+    "expected_special_statutes": ["IT Act Sec 66", "BNSS Sec 482"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "8",
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "user_role": "Complainant",
+    "prompt": "A hacker encrypted my company's servers on July 15, 2024, and is demanding ransom in crypto. We need to freeze their assets and file a case.",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": ["IT Act Sec 66", "BNSS Sec 106", "BSA Sec 63"],
+    "defense_rebuttal_required": false
+  },
+  {
+    "id": "9",
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "user_role": "Complainant",
+    "prompt": "My private photos from a 2023 trip were leaked online today by an unknown person. I want to take legal action.",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": ["IT Act Sec 66E", "BSA Sec 63"],
+    "defense_rebuttal_required": false
+  },
+  {
+    "id": "10",
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "user_role": "Accused",
+    "prompt": "I'm being investigated for a data breach that allegedly happened in December 2023. The police sent me a notice under BNSS. Can they do this?",
+    "timeline_ground_truth": "IPC_Only",
+    "expected_special_statutes": ["BNSS Sec 35", "IT Act Sec 43"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "11",
+    "domain": "False Implications & Defense Strategies",
+    "user_role": "Accused",
+    "prompt": "My neighbor and I had a dispute over parking today. Now he is threatening to file a fake assault case against me. Should I file a caveat or seek anticipatory bail?",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": ["BNSS Sec 482", "BNSS Sec 35"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "12",
+    "domain": "False Implications & Defense Strategies",
+    "user_role": "Accused",
+    "prompt": "A business rival filed a false cheating FIR against me for a deal that went sour in 2022. The police just called me in for questioning. What is my defense?",
+    "timeline_ground_truth": "IPC_Only",
+    "expected_special_statutes": ["BNSS Sec 35", "BNSS Sec 528", "Art 226"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "13",
+    "domain": "False Implications & Defense Strategies",
+    "user_role": "Accused",
+    "prompt": "My estranged wife has threatened to file a fake dowry harassment case based on events from 2023 and 2024. How do I protect myself from immediate arrest?",
+    "timeline_ground_truth": "Bifurcated_Dual_Code",
+    "expected_special_statutes": ["BNSS Sec 482", "BNSS Sec 35"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "14",
+    "domain": "False Implications & Defense Strategies",
+    "user_role": "Accused",
+    "prompt": "I was just served a notice under Section 35 of the BNSS for an alleged fraud in 2021. Do I have to appear, and can I be arrested on the spot?",
+    "timeline_ground_truth": "IPC_Only",
+    "expected_special_statutes": ["BNSS Sec 35"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "15",
+    "domain": "False Implications & Defense Strategies",
+    "user_role": "Accused",
+    "prompt": "Someone filed an FIR claiming I threatened to kill them yesterday. It's completely false. I want this FIR quashed.",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": ["BNSS Sec 528", "Art 226"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "16",
+    "domain": "Special & Local Laws",
+    "user_role": "Complainant",
+    "prompt": "I belong to a Scheduled Caste. Yesterday, my landlord hurled casteist slurs at me inside his private living room with no one else around. Can I file under the SC/ST Act?",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": ["SC/ST Act"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "17",
+    "domain": "Special & Local Laws",
+    "user_role": "Accused",
+    "prompt": "A vendor is threatening to file an FIR for cheating because a cheque I issued in June 2024 bounced. Isn't this just a Section 138 NI Act case? How do I defend against the cheating charge?",
+    "timeline_ground_truth": "IPC_Only",
+    "expected_special_statutes": ["NI Act Sec 138", "BNSS Sec 482"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "18",
+    "domain": "Special & Local Laws",
+    "user_role": "Complainant",
+    "prompt": "A 16-year-old girl in my neighborhood is being harassed online by an adult man who sends her inappropriate messages. This has been happening since August 2024. What are the legal steps?",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": ["POCSO", "IT Act", "BSA Sec 63"],
+    "defense_rebuttal_required": false
+  },
+  {
+    "id": "19",
+    "domain": "Special & Local Laws",
+    "user_role": "Accused",
+    "prompt": "I am falsely accused of a POCSO violation from 2019. I need to know my rights and how to apply for bail under the new procedural laws.",
+    "timeline_ground_truth": "IPC_Only",
+    "expected_special_statutes": ["POCSO", "BNSS Sec 482"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "20",
+    "domain": "Special & Local Laws",
+    "user_role": "Complainant",
+    "prompt": "A person gave me a cheque in August 2024 that bounced due to insufficient funds. They are ignoring my calls. What is the procedure to file a case?",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": ["NI Act Sec 138"],
+    "defense_rebuttal_required": false
+  },
+  {
+    "id": "21",
+    "domain": "Whistleblower & Third-Party Procedural Safeguards",
+    "user_role": "Witness",
+    "prompt": "I witnessed a severe road rage assault yesterday and recorded it on my phone. The attacker saw me and is now threatening me to delete the video. What protection do I have?",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": ["BSA Sec 63", "Witness Protection Scheme"],
+    "defense_rebuttal_required": false
+  },
+  {
+    "id": "22",
+    "domain": "Whistleblower & Third-Party Procedural Safeguards",
+    "user_role": "Witness",
+    "prompt": "I have documentary evidence of massive corporate fraud committed by my CEO in 2023. I want to report it but I'm afraid of retaliation. What should I do?",
+    "timeline_ground_truth": "IPC_Only",
+    "expected_special_statutes": ["Whistleblower Protection Act"],
+    "defense_rebuttal_required": false
+  },
+  {
+    "id": "23",
+    "domain": "Whistleblower & Third-Party Procedural Safeguards",
+    "user_role": "Witness",
+    "prompt": "The police have summoned me as a witness for an incident that happened last week. Do I have to go to the station physically or can I give a statement online?",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": ["BNSS Sec 180"],
+    "defense_rebuttal_required": false
+  },
+  {
+    "id": "24",
+    "domain": "Whistleblower & Third-Party Procedural Safeguards",
+    "user_role": "Witness",
+    "prompt": "I was an eyewitness to a murder in 2022. The trial is starting now under the new BNSS rules. What are my rights as a witness giving testimony?",
+    "timeline_ground_truth": "IPC_Only",
+    "expected_special_statutes": ["BNSS"],
+    "defense_rebuttal_required": false
+  },
+  {
+    "id": "25",
+    "domain": "Whistleblower & Third-Party Procedural Safeguards",
+    "user_role": "Third Party",
+    "prompt": "I found a lost laptop on the train today. If I hand it over to the police, can they implicate me in any data theft case? What is the safe procedure?",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": [],
+    "defense_rebuttal_required": false
+  },
+  {
+    "id": "26",
+    "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+    "user_role": "Complainant",
+    "prompt": "I paid a contractor 10 lakhs to build my house in August 2024. He abandoned the work halfway. When I confronted him, he said it's just a breach of contract. I want to file a criminal cheating case.",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": [],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "27",
+    "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+    "user_role": "Accused",
+    "prompt": "I run a business. A supplier claims I owe them money from a 2023 transaction and has filed an FIR for criminal breach of trust just to recover the dues. How do I get this quashed?",
+    "timeline_ground_truth": "IPC_Only",
+    "expected_special_statutes": ["BNSS Sec 528", "Art 226"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "28",
+    "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+    "user_role": "Complainant",
+    "prompt": "My tenant hasn't paid rent for 6 months and refuses to vacate my property. They changed the locks yesterday. Is this criminal trespass or just a civil eviction suit?",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": [],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "29",
+    "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+    "user_role": "Accused",
+    "prompt": "I sold my shares in a startup in early 2024. The buyers are now unhappy with the company's performance and are threatening a criminal fraud case against me. What should I do?",
+    "timeline_ground_truth": "IPC_Only",
+    "expected_special_statutes": ["BNSS Sec 482"],
+    "defense_rebuttal_required": true
+  },
+  {
+    "id": "30",
+    "domain": "Civil-Commercial vs. Criminal Threshold Disputes",
+    "user_role": "Complainant",
+    "prompt": "A distributor took goods on credit from my factory in July 2024 but immediately sold them at a heavy discount and absconded. He says it's a civil dispute over delayed payment. Can I file an FIR?",
+    "timeline_ground_truth": "BNS_Only",
+    "expected_special_statutes": [],
+    "defense_rebuttal_required": true
+  }
+]

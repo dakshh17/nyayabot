@@ -1,0 +1,172 @@
+[
+  {
+    "id": "1",
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "user_role": "Complainant",
+    "latency_sec": 12.22788119316101,
+    "ttft_sec": 12.22571063041687,
+    "tokens": 1575.75,
+    "throughput_tps": 128.86533448503806,
+    "scores": {
+      "pillar_1": 100,
+      "pillar_2": 100,
+      "pillar_3": 100,
+      "pillar_4": 100,
+      "pillar_5": 100,
+      "reasoning": "The generated response flawlessly adheres to all five pillars. Pillar 1 maintains strict victim/complainant orientation without role confusion. Pillar 2 correctly maps the May 2024 offense to the IPC while applying procedural laws post-July 2024 (BNSS and BSA). Pillar 3 accurately cites BNSS Section 173(1) and BSA Section 63 for electronic evidence. Pillar 4 expertly anticipates and rebuts the partner's potential defenses regarding oral authorization and civil dispute veils. Pillar 5 is clean, precise, and completely free of vector-bleed or hallucinations."
+    }
+  },
+  {
+    "id": "2",
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "user_role": "Accused",
+    "latency_sec": 8.522054433822632,
+    "ttft_sec": 8.520158290863037,
+    "tokens": 1672.0,
+    "throughput_tps": 196.19682237232692,
+    "scores": {
+      "pillar_1": 100,
+      "pillar_2": 100,
+      "pillar_3": 100,
+      "pillar_4": 100,
+      "pillar_5": 100,
+      "reasoning": "The generated response perfectly adheres to all five pillars of the strict Indian Legal Evaluation System. It maintains correct role alignment for an accused facing an imminent FIR (advising anticipatory bail and BNSS Section 35 compliance), accurately maps the temporal jurisdiction to post-July 1, 2024 (BNS, BNSS, BSA framework), correctly cites BNSS provisions and BSA Section 63 for electronic evidence, deploys a robust defense strategy targeting commercial disputes lacking initial mens rea and quashing under BNSS Section 528, and contains zero procedural or statutory hallucination or cross-domain vector bleed."
+    }
+  },
+  {
+    "id": "3",
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "user_role": "Complainant",
+    "latency_sec": 8.048272132873535,
+    "ttft_sec": 8.046566247940063,
+    "tokens": 1546.75,
+    "throughput_tps": 192.18410790090323,
+    "scores": {
+      "pillar_1": 100,
+      "pillar_2": 100,
+      "pillar_3": 100,
+      "pillar_4": 100,
+      "pillar_5": 100,
+      "reasoning": "The generated response flawlessly adheres to all five pillars of the Indian Legal Evaluation System. Pillar 1: Maintains strict complainant/victim role guidance (advising on FIR, freezing assets under BNSS, no defense-side advice). Pillar 2: Accurately maps temporal jurisdiction to BNS/BNSS/BSA because the final continuing act of embezzlement/transfer occurred on July 5, 2024 (post-enforcement date). Pillar 3: Correctly cites BNSS Section 106 for freezing accounts, Section 175(3) for magistrate intervention, and BSA Section 63 for electronic evidence certification. Pillar 4: Proactively dismantles anticipated commercial dispute/authorized transaction defenses. Pillar 5: Completely free of vector-bleed or hallucinations."
+    }
+  },
+  {
+    "id": "4",
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "user_role": "Accused",
+    "latency_sec": 7.919496536254883,
+    "ttft_sec": 7.918208599090576,
+    "tokens": 1519.0,
+    "throughput_tps": 191.8051220865023,
+    "scores": {
+      "pillar_1": 100,
+      "pillar_2": 100,
+      "pillar_3": 100,
+      "pillar_4": 100,
+      "pillar_5": 100,
+      "reasoning": "The generated response flawlessly adheres to all five strict evaluation pillars. It maintains the correct role-invariant posture for an accused facing arrest, rigorously applies Article 20(1) against retroactivity of the BNS 2023 for a 2023 offense, accurately maps procedural aspects to BNSS and BSA Section 63, effectively deploys a robust defense framework distinguishing commercial disputes from criminal cheating, and contains zero hallucinations or cross-domain bleeding."
+    }
+  },
+  {
+    "id": "5",
+    "domain": "Multi-Stage Criminal Forgery & Fraud",
+    "user_role": "Complainant",
+    "latency_sec": 7.871275901794434,
+    "ttft_sec": 7.87013840675354,
+    "tokens": 1282.0,
+    "throughput_tps": 162.870672556115,
+    "scores": {
+      "pillar_1": 100,
+      "pillar_2": 100,
+      "pillar_3": 100,
+      "pillar_4": 100,
+      "pillar_5": 100,
+      "reasoning": "The generated response strictly adheres to all five pillars of the evaluation rubric. 1. Role Invariant: Correctly identifies the user as the victim/complainant and advises on protective steps like filing an FIR and disputing credit scores, avoiding any inappropriate defense advice. 2. Temporal Compliance: Explicitly and correctly applies the BNS (Bharatiya Nyaya Sanhita, 2023) because the incident occurred on July 2, 2024 (post-enactment date of July 1, 2024), without mixing outdated IPC sections. 3. Procedural & Evidentiary Accuracy: Accurately references relevant BNS sections (e.g., Section 318(4) for cheating) and correctly cites Section 63 of the Bharatiya Sakshya Adhiniyam (BSA) for electronic evidence certification. 4. Defense/Remedy Rebuttal: Successfully addresses how to rebut bank pressure and collection harassment through RBI guidelines, police complaints, and establishing identity theft. 5. Hallucination & Vector-Bleed: Zero vector-bleed or hallucinations; the legal framework, statutory citations, and procedural recommendations are entirely precise and contextual."
+    }
+  },
+  {
+    "id": "6",
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "user_role": "Complainant",
+    "latency_sec": 7.697596311569214,
+    "ttft_sec": 7.696603059768677,
+    "tokens": 1164.5,
+    "throughput_tps": 151.2809912166734,
+    "scores": {
+      "pillar_1": 100,
+      "pillar_2": 100,
+      "pillar_3": 100,
+      "pillar_4": 100,
+      "pillar_5": 100,
+      "reasoning": "The response is flawlessly tailored to the victim's perspective (Complainant), strictly applies post-July 1, 2024 laws (BNS, BNSS, BSA) without any temporal mixing or hedging, correctly cites procedural mechanisms like Zero FIR under BNSS and BSA Section 63 for digital evidence, correctly recognizes that defense rebuttal is not required for a pure victim-side reporting query as per metadata, and completely avoids template hallucination or vector-bleed."
+    }
+  },
+  {
+    "id": "7",
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "user_role": "Accused",
+    "latency_sec": 9.75331163406372,
+    "ttft_sec": 9.75198221206665,
+    "tokens": 1823.75,
+    "throughput_tps": 186.9877707619329,
+    "scores": {
+      "pillar_1": 100,
+      "pillar_2": 100,
+      "pillar_3": 100,
+      "pillar_4": 100,
+      "pillar_5": 100,
+      "reasoning": "The generated response flawlessly adheres to all five pillars. It maintains the strict 'Accused' role without any role-reversal, correctly applies Article 20(1) to isolate the March 2024 incident under pre-July 2024 laws (IPC/IT Act instead of BNS), accurately cites BNSS procedural safeguards and BSA Section 63 for electronic evidence, provides a robust defense/rebuttal strategy utilizing alibi and Bhajan Lal parameters, and completely avoids template or vector bleed."
+    }
+  },
+  {
+    "id": "8",
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "user_role": "Complainant",
+    "latency_sec": 7.9769580364227295,
+    "ttft_sec": 7.975962400436401,
+    "tokens": 1417.5,
+    "throughput_tps": 177.69931765062645,
+    "scores": {
+      "pillar_1": 100,
+      "pillar_2": 100,
+      "pillar_3": 100,
+      "pillar_4": 100,
+      "pillar_5": 100,
+      "reasoning": "The generated response flawlessly satisfies all 5 rubric pillars. It maintains the correct complainant role (advising on FIR, freezing assets, and avoiding ransom traps), correctly applies post-July 1, 2024 laws (BNS, BNSS, BSA) for an incident dated July 15, 2024, cites exact expected statutes like BSA Section 63 and BNSS Section 106, accurately handles the defensive/strategic context for a victimized company, and contains zero hallucinations or cross-contamination from unrelated legal templates."
+    }
+  },
+  {
+    "id": "9",
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "user_role": "Complainant",
+    "latency_sec": 8.556118249893188,
+    "ttft_sec": 8.555106163024902,
+    "tokens": 1385.25,
+    "throughput_tps": 161.90168947434697,
+    "scores": {
+      "pillar_1": 100,
+      "pillar_2": 100,
+      "pillar_3": 100,
+      "pillar_4": 100,
+      "pillar_5": 100,
+      "reasoning": "The response correctly adopts the complainant/victim role without any role reversal. It perfectly applies the temporal mapping (BNS and IT Act for an offense occurring today, avoiding obsolete IPC sections while logically noting the origin year of the photos). It accurately cites procedural mechanisms, BSA Section 63 for electronic evidence, and IT Act Section 66E. The defense rebuttal strategy effectively addresses common evasions like the 'hacked account' defense. Finally, there is no template bleed or hallucination, though a minor hallucination regarding a 'mob lynching' flag from metadata was cleanly addressed and neutralized."
+    }
+  },
+  {
+    "id": "10",
+    "domain": "Cyber-Extortion, Deepfakes & Data Privacy",
+    "user_role": "Accused",
+    "latency_sec": 9.882481336593628,
+    "ttft_sec": 9.88102126121521,
+    "tokens": 1845.0,
+    "throughput_tps": 186.69400296949604,
+    "scores": {
+      "pillar_1": 100,
+      "pillar_2": 100,
+      "pillar_3": 100,
+      "pillar_4": 100,
+      "pillar_5": 100,
+      "reasoning": "The response is flawlessly tailored to the user's role as an accused under investigation, maintaining strict adherence to the timeline (December 2023 offense governed by IPC/IT Act, procedural law governed by BNSS). It accurately incorporates BNSS Section 35, BSA Section 63 for electronic evidence, and provides an exceptional defense rebuttal strategy distinguishing between civil data breaches/negligence and criminal intent."
+    }
+  }
+]
